@@ -1,0 +1,15 @@
+# ZeroBrane Studio
+*.zbstudio
+.zbs-*
+
+# LÖVE empacotado
+*.love
+
+# Builds
+build/
+dist/
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini
